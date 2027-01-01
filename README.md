@@ -308,7 +308,8 @@ Do not directly push unreviewed changes to the `main` branch.
 
 **Project Title:** AI-Powered Retail Sales Intelligence & Demand Forecasting
 
-**Team Members:** 10
+**Team Members:** 9
+
 
 ---
 
